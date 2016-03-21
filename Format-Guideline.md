@@ -21,22 +21,22 @@
 
 4. The **MOST IMPORTANT** thing:
 
-DO NOT leave ANY space at the end of line or in the line between Q and A.
+   DO NOT leave ANY space at the end of line or in the line between Q and A.
 
-i.e.
+   i.e.
 
-Good example:
-(there is no space after `good?`, neither in the line between Q and A)
-```
-- Am I good?
+   Good example:
+   (there is no space after `good?`, neither in the line between Q and A)
+   ```
+   - Am I good?
 
-  Exactly!
-```
+      Exactly!
+   ```
 
-Bad example:
-(there is a space after `good?`, also another one in the line between Q and A)
-```
-- Am I good?
+   Bad example:
+   (there is a space after `good?`, also another one in the line between Q and A)
+   ```
+   - Am I good?
  
-  Nope!
-```
+      Nope!
+   ```
